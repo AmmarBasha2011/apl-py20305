@@ -1,0 +1,20 @@
+{
+  "name": "py20305",
+  "package": "py20305",
+  "version": "1.0.0",
+  "title": "مكتبة py20305 للغة APL",
+  "description": "مكتبة py20305 للغة APL. كلمات عربية للغة APL تلف حزمة py20305.",
+  "entry": "py20305_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py20305"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py20305"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py20305"
+}
